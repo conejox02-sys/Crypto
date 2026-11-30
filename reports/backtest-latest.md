@@ -6,7 +6,7 @@
 - win_rate_pct: 21.4
 - net_pnl: 147.22
 - return_pct: 14.72
-- buy_and_hold_pct: -3.5
+- buy_and_hold_pct: -2.89
 - profit_factor: 1.62
 - avg_r: 0.392
 - fees: 88.75
