@@ -1,9 +1,9 @@
-# Walk-forward research 2026-12-01
+# Walk-forward research 2026-12-02
 
-- data: file:data/sol-15m.json, 17279 x 15m bars, 2026-06-04 07:45 to 2026-12-01 07:15 UTC
+- data: file:data/sol-15m.json, 17279 x 15m bars, 2026-06-05 14:30 to 2026-12-02 14:00 UTC
 - train: first 11519 bars; test (out of sample): last 5760 bars
-- buy & hold over test: -39.63%
-- combos: 324 in 39s
+- buy & hold over test: -39.77%
+- combos: 324 in 40s
 
 | config | train ret% | train PF | train n | train DD% | TEST ret% | TEST PF | TEST n | TEST DD% |
 |---|---|---|---|---|---|---|---|---|
