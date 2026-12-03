@@ -1,0 +1,380 @@
+{
+  "bars": 17279,
+  "current": {
+    "test": {
+      "avg_r": 0.0,
+      "fees": 0,
+      "max_drawdown_pct": 0.0,
+      "net_pnl": 0,
+      "profit_factor": 0.0,
+      "return_pct": 0.0,
+      "trades": 0,
+      "win_rate_pct": 0.0
+    },
+    "train": {
+      "avg_r": 0.433,
+      "fees": 87.69,
+      "max_drawdown_pct": 7.16,
+      "net_pnl": 159.59,
+      "profit_factor": 1.7,
+      "return_pct": 15.96,
+      "trades": 41,
+      "win_rate_pct": 22.0
+    }
+  },
+  "recommended": null,
+  "source": "file:data/sol-15m.json",
+  "split": 11519,
+  "top": [
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 10.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 5.251243781094527,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 1.349,
+        "fees": 60.97,
+        "max_drawdown_pct": 4.02,
+        "net_pnl": 211.14,
+        "profit_factor": 2.52,
+        "return_pct": 21.11,
+        "trades": 27,
+        "win_rate_pct": 22.2
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 10.0,
+        "donchian_len": 20,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 3.8319502074688794,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 1.123,
+        "fees": 67.8,
+        "max_drawdown_pct": 4.82,
+        "net_pnl": 184.66,
+        "profit_factor": 2.14,
+        "return_pct": 18.47,
+        "trades": 30,
+        "win_rate_pct": 20.0
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 10.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.5,
+        "regime_ema": 2880,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 3.4054726368159205,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 1.015,
+        "fees": 53.85,
+        "max_drawdown_pct": 4.02,
+        "net_pnl": 136.93,
+        "profit_factor": 1.99,
+        "return_pct": 13.69,
+        "trades": 25,
+        "win_rate_pct": 20.0
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.5,
+        "atr_target": 10.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 3.0,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.774,
+        "fees": 56.69,
+        "max_drawdown_pct": 5.94,
+        "net_pnl": 178.22,
+        "profit_factor": 2.06,
+        "return_pct": 17.82,
+        "trades": 26,
+        "win_rate_pct": 23.1
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 8.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 2.8795918367346935,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.908,
+        "fees": 61.11,
+        "max_drawdown_pct": 4.9,
+        "net_pnl": 141.1,
+        "profit_factor": 2.0,
+        "return_pct": 14.11,
+        "trades": 28,
+        "win_rate_pct": 21.4
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.5,
+        "atr_target": 8.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 2.6498316498316496,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.651,
+        "fees": 57.75,
+        "max_drawdown_pct": 5.94,
+        "net_pnl": 157.43,
+        "profit_factor": 1.9,
+        "return_pct": 15.74,
+        "trades": 27,
+        "win_rate_pct": 25.9
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.5,
+        "atr_target": 8.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.4,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 2.558659217877095,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.422,
+        "fees": 98.49,
+        "max_drawdown_pct": 7.16,
+        "net_pnl": 183.23,
+        "profit_factor": 1.68,
+        "return_pct": 18.32,
+        "trades": 45,
+        "win_rate_pct": 22.2
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 5.0,
+        "donchian_len": 30,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 2.443207126948775,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.571,
+        "fees": 71.57,
+        "max_drawdown_pct": 4.49,
+        "net_pnl": 109.73,
+        "profit_factor": 1.69,
+        "return_pct": 10.97,
+        "trades": 33,
+        "win_rate_pct": 27.3
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 8.0,
+        "donchian_len": 20,
+        "min_atr_pct": 0.5,
+        "regime_ema": 1920,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 2.377551020408163,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.732,
+        "fees": 67.59,
+        "max_drawdown_pct": 4.9,
+        "net_pnl": 116.54,
+        "profit_factor": 1.72,
+        "return_pct": 11.65,
+        "trades": 31,
+        "win_rate_pct": 19.4
+      }
+    },
+    {
+      "params": {
+        "atr_stop": 1.0,
+        "atr_target": 10.0,
+        "donchian_len": 20,
+        "min_atr_pct": 0.5,
+        "regime_ema": 2880,
+        "regime_slope_bars": 288,
+        "setups": {
+          "breakout": true,
+          "pullback": false
+        }
+      },
+      "score": 2.3257261410788383,
+      "test": {
+        "avg_r": 0.0,
+        "fees": 0,
+        "max_drawdown_pct": 0.0,
+        "net_pnl": 0,
+        "profit_factor": 0.0,
+        "return_pct": 0.0,
+        "trades": 0,
+        "win_rate_pct": 0.0
+      },
+      "train": {
+        "avg_r": 0.809,
+        "fees": 60.25,
+        "max_drawdown_pct": 4.82,
+        "net_pnl": 112.07,
+        "profit_factor": 1.7,
+        "return_pct": 11.21,
+        "trades": 28,
+        "win_rate_pct": 17.9
+      }
+    }
+  ]
+}
