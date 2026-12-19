@@ -1,9 +1,9 @@
-# Walk-forward research 2026-12-18
+# Walk-forward research 2026-12-19
 
-- data: file:data/sol-15m.json, 17279 x 15m bars, 2026-06-21 21:15 to 2026-12-18 20:45 UTC
+- data: file:data/sol-15m.json, 17279 x 15m bars, 2026-06-22 10:45 to 2026-12-19 10:15 UTC
 - train: first 11519 bars; test (out of sample): last 5760 bars
-- buy & hold over test: -45.29%
-- combos: 324 in 20s
+- buy & hold over test: -42.37%
+- combos: 324 in 28s
 
 | config | train ret% | train PF | train n | train DD% | TEST ret% | TEST PF | TEST n | TEST DD% |
 |---|---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | breakout stop=1.0 tgt=8.0 minatr=0.5 donch=30 regime=30d | 9.97 | 1.77 | 24 | 4.02 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.5 tgt=8.0 minatr=0.4 donch=30 regime=30d | 17.02 | 1.77 | 38 | 7.16 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.5 tgt=10.0 minatr=0.5 donch=30 regime=30d | 13.89 | 1.98 | 21 | 5.94 | 0.0 | 0.0 | 0 | 0.0 |
-| breakout stop=1.5 tgt=10.0 minatr=0.5 donch=30 regime=0d | 14.1 | 1.67 | 34 | 6.06 | -4.34 | 0.68 | 22 | 7.38 |
+| breakout stop=1.5 tgt=10.0 minatr=0.5 donch=30 regime=0d | 14.1 | 1.67 | 34 | 6.06 | -0.07 | 1.0 | 22 | 7.38 |
 
 ## Verdict
 
