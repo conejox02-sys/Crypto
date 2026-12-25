@@ -251,12 +251,12 @@
       },
       "score": 2.554469273743017,
       "test": {
-        "avg_r": -0.125,
-        "fees": 58.94,
+        "avg_r": -0.162,
+        "fees": 58.93,
         "max_drawdown_pct": 8.2,
-        "net_pnl": -21.84,
-        "profit_factor": 0.85,
-        "return_pct": -2.18,
+        "net_pnl": -28.73,
+        "profit_factor": 0.81,
+        "return_pct": -2.87,
         "trades": 31,
         "win_rate_pct": 9.7
       },
