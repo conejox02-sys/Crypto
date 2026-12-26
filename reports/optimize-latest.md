@@ -1,9 +1,9 @@
-# Walk-forward research 2026-12-25
+# Walk-forward research 2026-12-26
 
-- data: file:data/sol-15m.json, 17279 x 15m bars, 2026-06-28 22:00 to 2026-12-25 21:30 UTC
+- data: file:data/sol-15m.json, 17279 x 15m bars, 2026-06-29 11:45 to 2026-12-26 11:15 UTC
 - train: first 11519 bars; test (out of sample): last 5760 bars
-- buy & hold over test: -38.99%
-- combos: 324 in 28s
+- buy & hold over test: -40.14%
+- combos: 324 in 32s
 
 | config | train ret% | train PF | train n | train DD% | TEST ret% | TEST PF | TEST n | TEST DD% |
 |---|---|---|---|---|---|---|---|---|
@@ -11,13 +11,13 @@
 | breakout stop=1.0 tgt=10.0 minatr=0.5 donch=30 regime=20d | 16.27 | 2.39 | 22 | 4.02 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.0 tgt=10.0 minatr=0.5 donch=30 regime=30d | 15.39 | 2.23 | 23 | 4.02 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.0 tgt=10.0 minatr=0.5 donch=20 regime=20d | 13.73 | 1.99 | 25 | 4.82 | 0.0 | 0.0 | 0 | 0.0 |
-| breakout stop=1.0 tgt=10.0 minatr=0.5 donch=30 regime=0d | 17.1 | 1.97 | 32 | 6.13 | -10.63 | 0.0 | 23 | 13.2 |
 | breakout stop=1.0 tgt=8.0 minatr=0.5 donch=30 regime=20d | 10.81 | 1.89 | 23 | 4.02 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.0 tgt=10.0 minatr=0.5 donch=20 regime=30d | 12.86 | 1.88 | 26 | 4.82 | 0.0 | 0.0 | 0 | 0.0 |
-| breakout stop=1.5 tgt=8.0 minatr=0.4 donch=30 regime=0d | 18.29 | 1.6 | 52 | 7.16 | -2.87 | 0.81 | 31 | 8.2 |
 | breakout stop=1.0 tgt=8.0 minatr=0.5 donch=30 regime=30d | 9.97 | 1.77 | 24 | 4.02 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.5 tgt=8.0 minatr=0.4 donch=30 regime=30d | 17.02 | 1.77 | 38 | 7.16 | 0.0 | 0.0 | 0 | 0.0 |
 | breakout stop=1.5 tgt=10.0 minatr=0.5 donch=30 regime=30d | 13.89 | 1.98 | 21 | 5.94 | 0.0 | 0.0 | 0 | 0.0 |
+| breakout stop=1.5 tgt=5.0 minatr=0.4 donch=20 regime=30d | 15.96 | 1.55 | 50 | 6.89 | 0.0 | 0.0 | 0 | 0.0 |
+| breakout stop=1.5 tgt=10.0 minatr=0.5 donch=30 regime=20d | 13.71 | 1.97 | 21 | 5.94 | 0.0 | 0.0 | 0 | 0.0 |
 
 ## Verdict
 
